@@ -31,7 +31,7 @@ section.wrap{padding:clamp(56px,8vw,104px) 0 0}section>h2{font-size:clamp(2.3rem
 .pigeon img{width:clamp(96px,17vw,190px)}.pigeon h2{font-size:clamp(2.3rem,5vw,3.6rem)}.pigeon p{margin:14px 0 24px;max-width:54ch}.pigeon .btn{background:#d7f36b;color:#182e2b}.pigeon .btn:hover{background:#fff}.pigeon :focus-visible{outline-color:#fff}
 .talk{padding-bottom:clamp(56px,8vw,104px)!important}.talk p{max-width:56ch;margin-top:14px}
 footer{background:var(--ink);color:#dfe6dc;padding:30px 0}footer .wrap{display:flex;flex-wrap:wrap;gap:8px 26px}footer a{color:#fff;padding:6px 0}footer span{margin-right:auto;padding:6px 0}
-.page{max-width:680px;padding:20px 0 80px}.page h1{font-size:clamp(2.4rem,7vw,3.6rem);margin:26px 0 8px}.page h2{font-size:1.8rem;margin:34px 0 8px}
+.page{max-width:680px;padding:20px 0 80px}.page h1{font-size:clamp(2.4rem,7vw,3.6rem);margin:26px 0 8px}.page h2{font-size:1.8rem;margin:34px 0 8px}.page p+p{margin-top:12px}
 @media(max-width:900px){.games .panel{grid-column:span 3}.games .duo{grid-column:span 6}.games .wide{grid-column:span 6;grid-template-columns:1fr}.games .wide img{margin:0 0 0 26px;width:calc(100% - 26px)}}
 @media(max-width:680px){.big{grid-template-columns:1fr}.big .pic{margin-top:0;max-height:380px}.games .panel,.games .duo{grid-column:span 6}.blox{grid-template-columns:1fr}.pigeon .wrap{grid-template-columns:1fr}.line{justify-content:flex-start}}
 @media(max-width:420px){.games .duo{grid-template-columns:1fr 130px}}
